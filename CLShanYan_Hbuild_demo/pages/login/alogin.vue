@@ -77,6 +77,8 @@
 				} else if (platform == 'ios') {
 					appid = '7I5nJT7h';//appID与bundleID绑定
 				}
+				//设置 log 开关，开启之后能打印SDK内部日志信息
+				shanYanSDKModule.setDebug(true);
 				//闪验SDK 初始化
 				shanYanSDKModule.init({
 					appid: appid,
